@@ -1,0 +1,3 @@
+# Validation Result
+
+> Stato: TODO

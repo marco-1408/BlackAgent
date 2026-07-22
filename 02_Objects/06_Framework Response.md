@@ -1,0 +1,3 @@
+# Framework Response
+
+> Stato: TODO

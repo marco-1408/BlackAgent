@@ -1,0 +1,1 @@
+Il Workflow rappresenta la conoscenza corrente del framework. La sua progettazione inizierà dopo il completamento del protocollo JASP, poiché dovrà essere costruito per soddisfare i requisiti informativi richiesti dal protocollo.

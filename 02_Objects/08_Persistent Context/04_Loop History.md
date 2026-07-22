@@ -1,0 +1,3 @@
+# Loop History
+
+> Stato: TODO
